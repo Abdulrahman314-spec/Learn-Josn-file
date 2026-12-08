@@ -1,32 +1,20 @@
-# Understanding JSON — A Practical Guide
+# Learn JSON
 
-A small, browser-based crash course that introduces JSON syntax and data types, explains common formatting mistakes, and provides a live JSON validator and formatter.
+A JSON guide that runs in the browser: it explains the syntax, then lets you paste JSON in and check it.
 
-## Confirmed features
+## What it does
 
-- Explains JSON objects, keys, values, arrays, and the supported value types.
-- Presents a basic edit–validate–format–save–use workflow and examples of common JSON syntax errors.
-- Includes a live validator that checks the editor contents as you type and displays parse errors.
-- Formats valid JSON with two-space indentation using the **Format** button.
-- Shows examples of parsing and stringifying JSON in code, plus a brief JSON Schema example.
-- Provides in-page section navigation with an active-section indicator and responsive layout styling.
+- Explains objects, keys, values, arrays and the value types JSON allows.
+- Shows the edit, validate, format, save, use workflow, with examples of the mistakes people make most.
+- A live validator that checks what you type and shows the parse error when it is not valid.
+- A Format button that reprints valid JSON with two-space indentation.
+- Examples of `JSON.parse` and `JSON.stringify`, and a short JSON Schema example.
+- A sidebar that follows the section you are reading.
 
-## Technologies
+## Built with
 
-- HTML for the page content and controls.
-- CSS for layout, styling, and responsive behavior.
-- Vanilla JavaScript with the browser's built-in `JSON.parse` and `JSON.stringify` APIs.
+HTML, CSS and plain JavaScript. No libraries, no build step.
 
-No framework, external library, package manifest, or build configuration is present in the inspected project files.
+## How to run it
 
-## Run locally
-
-Open `index.html` in a web browser. The page references the local `style.css` and `main.js` files directly, so no build step is indicated by the project.
-
-## Project files
-
-- `index.html` — educational page content and validator controls.
-- `main.js` — navigation highlighting, live validation, and JSON formatting behavior.
-- `style.css` — visual presentation and responsive layout.
-
-The page's navigation links point to sections within the same document. No external project links or deployment instructions are present in the inspected files.
+Open `index.html` in a browser.
